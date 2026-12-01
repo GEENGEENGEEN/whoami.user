@@ -1,5 +1,6 @@
 <h1 align="center">Hi, I'm Geen Caille Malaguena 👋</h1>
-<h3 align="center">CS student at Caraga State University · Web, ML/CV & cybersecurity developer · Founder of PROJECT ABAY</h3>
+<h3 align="center">CS student at Caraga State University · Web, ML/CV & cybersecurity developer</h3>
+<h3 align="center">Founder of PROJECT ABAY</h3>
 
 <p align="center">
   <a href="https://geenmalaguena.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
