@@ -1,6 +1,6 @@
 <h1 align="center">I'm Geen Caille Malaguena</h1>
 <h3 align="center">CS student at Caraga State University</h3>
-<h2 align="center">Web, ML/CV & cybersecurity developer</h2>
+<h2 align="center">Web, ML/CV & CYBERSEC</h2>
 <h3 align="center">Founder of PROJECT ABAY</h3>
 
 <p align="center">
@@ -14,17 +14,17 @@
 
 ---
 
-### 👩‍💻 About me
+### About me
 
-- 🎓 BS Computer Science student at **Caraga State University** (2023 – 2028)
-- 🚀 Founder of **PROJECT ABAY**, a Filipino Sign Language (FSL) AI startup incubated at CSU Navigatu TBI
-- 🚩 Team captain of **CarSU Cyberninja**, our CTF team (OSINT, reverse engineering, web exploitation)
-- 🔭 Currently building **ABAY**, **Senyasi**, **AquaTerra**, a dialect-conditioned FSL model, and **Anaconda**, my own scripting language
-- 🧠 I own the architecture and hand-tune the code, and use AI to draft and move faster. I review every diff.
-- 🌱 Open to **internships** and **collaborations**
-- 📍 Caraga, Philippines
+-  BS Computer Science student at **Caraga State University** (2023 – 2028)
+-  Founder of **PROJECT ABAY**, a Filipino Sign Language (FSL) AI startup incubated at CSU Navigatu TBI
+-  Team captain of **CarSU Cyberninja**, our CTF team (OSINT, reverse engineering, web exploitation)
+-  Currently building **ABAY**, **Senyasi**, **AquaTerra**, a dialect-conditioned FSL model, and **Anaconda**, my own scripting language
+-  I own the architecture and hand-tune the code, and use AI to draft and move faster. I review every diff.
+-  Open to **internships** and **collaborations**
+-  Caraga, Philippines
 
-### 🛠️ Tech stack
+### Tech stack
 
 **Web**<br/>
 <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite,threejs,nodejs,express,mongodb,vercel" alt="Web" />
@@ -52,7 +52,7 @@
 <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
 <img src="https://img.shields.io/badge/Agentic_coding-6E40C9?style=flat-square" alt="Agentic coding" />
 
-### 🚀 Featured projects
+### Featured projects
 
 | Project | What it is | Built with |
 |---|---|---|
@@ -64,7 +64,7 @@
 | **Anaconda** *(in design)* | Python-like scripting language for security workflows | C, Flex, Bison |
 | **Portable Offensive Lab** *(building)* | Kali Linux and Parrot OS on an external SSD | Kali, Parrot OS |
 
-### 💼 Experience
+### Experience
 
 - **Founder**, PROJECT ABAY · *Feb 2026 – present*
 - **Chief Security Officer**, [Atong Ani](https://atongani.com), a farm-to-buyer produce marketplace · *Jun 2026 – present*
@@ -72,34 +72,21 @@
 - **Treasurer**, CSU Robotics Enthusiasts Club (RobEC) · *2023 – present*
 - **Member**, CSU Computer Science Society
 
-### 🏆 Awards
+### Awards
 
-- 🥇 **Champion**, Philippine Startup Challenge Regional Pitching, DICT Region XIII, with ABAY (Nov 2026)
-- 🥈 **2nd Place**, MindKraft'26 International CTF, India (Mar 2026)
-- 🥈 **2nd Place**, Pagsanyog 2026 Startup Pitching, STEM category (May 2026)
-- 🥉 **1st Runner-Up**, Daug 2026 CTF (Mar 2026)
-- 🎨 **Design Excellence**, NSTW RoboTech Cup 2025, DOST, with CSU RobEC (Nov 2025)
-- 🚩 **#77**, BroncoCTF 2026, Santa Clara University, with Cyberninja (Jul 2026)
+- **Champion**, Philippine Startup Challenge Regional Pitching, DICT Region XIII, with ABAY (Nov 2026)
+- **2nd Place**, MindKraft'26 International CTF, India (Mar 2026)
+- **2nd Place**, Pagsanyog 2026 Startup Pitching, STEM category (May 2026)
+- **1st Runner-Up**, Daug 2026 CTF (Mar 2026)
+- **Design Excellence**, NSTW RoboTech Cup 2025, DOST, with CSU RobEC (Nov 2025)
+- **#77**, BroncoCTF 2026, Santa Clara University, with Cyberninja (Jul 2026)
 
-### 📜 Certificates and training
+### Certificates and training
 
 - Philippine Startup Challenge XI, Mindanao Cluster-wide Finalist, DICT
 - Hack4Gov Competition 2026, DICT Caraga with CERT-PH
 - Market Analysis, IP Valuation and MVP Workshop, CSU Navigatu TBI
 - Ethical Hacking and Responsible Disclosure, West Visayas State University
 - 🧩 68 challenges solved on CyLab Academy (43 easy, 17 medium, 8 hard). My strongest area is web exploitation.
-
-### 📊 GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GEENGEENGEEN&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GEENGEENGEEN&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-<p>
-  <img src="https://streak-stats.demolab.com?user=GEENGEENGEEN&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-<p>
-  <img src="https://ghchart.rshah.org/7aa2f7/GEENGEENGEEN" alt="Contribution graph" />
-</p>
 
 <p align="center"><i>📄 <a href="https://geenmalaguena.vercel.app/Malaguena-CV.pdf">Download my CV</a></i></p>
