@@ -8,7 +8,6 @@
   <a href="https://linkedin.com/in/geen-caille-malague%C3%B1a-b1093a383"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:meepoo.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://profile.hackthebox.com/profile/019e7770-bfc6-726e-a023-e5b0c33a44ad"><img src="https://img.shields.io/badge/HackTheBox-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="HackTheBox" /></a>
-  <a href="https://www.tiktok.com/@geeniorr"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
   <img src="https://komarev.com/ghpvc/?username=GEENGEENGEEN&color=blueviolet&style=for-the-badge" alt="Profile views" />
 </p>
 
