@@ -1,5 +1,6 @@
-<h1 align="center">Hi, I'm Geen Caille Malaguena 👋</h1>
-<h3 align="center">CS student at Caraga State University · Web, ML/CV & cybersecurity developer</h3>
+<h1 align="center">I'm Geen Caille Malaguena</h1>
+<h3 align="center">CS student at Caraga State University</h3>
+<h2 align="center">Web, ML/CV & cybersecurity developer</h2>
 <h3 align="center">Founder of PROJECT ABAY</h3>
 
 <p align="center">
